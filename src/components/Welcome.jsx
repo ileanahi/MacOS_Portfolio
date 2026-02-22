@@ -76,8 +76,8 @@ const Welcome = () => {
   return (
     <section id="welcome">
       <p ref={subtitleRef}>
-      {renderText("Hey, I'm Ileana! Welcome to my", 'text-3xl font-georama', 100)}</p>
-      <h1 ref={titleRef} className="mt-7">{renderText("portfolio", 'text-9xl italic font-georama')}</h1>
+      {renderText("Aloha, Kou inoa Ileana! Welina mai i kaʻu", 'text-3xl font-georama', 100)}</p>
+      <h1 ref={titleRef} className="mt-7">{renderText("waihona hana", 'text-9xl italic font-georama')}</h1>
 
       <div className="small-screen">This portfolio is designed for desktop/tablet screens only.</div>
     </section>
